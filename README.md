@@ -49,7 +49,7 @@ npx skills add GithubMingEnter/explain-concept-zh --skill explain-concept-zh --a
 
 技能的主要内容在 [SKILL.md](skills/explain-concept-zh/SKILL.md)。有 Python 3 时可使用随附的[保存脚本](skills/explain-concept-zh/scripts/save_note.py)，也可以直接使用 Codex 的文件工具。
 
-[我给 Codex 写了个记笔记的 Skill](docs/introducing-explain-concept-zh.md) 记录了我为什么这样写。欢迎在 [Issues](https://github.com/GithubMingEnter/explain-concept-zh/issues) 里贴出具体的提问和没讲清楚的段落。
+第一次用可以跟着[《我怎样用 Codex 学一个新概念》](docs/introducing-explain-concept-zh.md)写一篇 RMSProp 笔记，再把追问的结果补回原文。欢迎在 [Issues](https://github.com/GithubMingEnter/explain-concept-zh/issues) 里贴出具体的提问和没讲清楚的段落。
 
 ## 许可
 
