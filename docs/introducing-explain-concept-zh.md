@@ -109,8 +109,6 @@ $explain-concept-zh 边际效应 --input "课件/第三讲.md" -o "经济学/第
 
 `--input` 后面是给 Codex 读的材料，`-o` 后面是新笔记的文件名。两项都可以省略，直接说“参考哪份课件，保存到哪里”也一样。
 
-我还用这个 Skill 问过 [ABS 和 PLA 怎么选](https://github.com/GithubMingEnter/explain-concept-zh/blob/main/examples/abs-vs-pla.md)。那次是想给相机打印个外壳。“怎么用”写的是拿同一个小试样比较翘边和尺寸偏差，没必要塞一段 Python。
-
 所以第一次试的时候，我建议你拿一个最近正好用得上的概念，把下面这句话补完，发给 Codex。
 
 ```text
